@@ -91,12 +91,15 @@ video {
 
 
 div.home-container {
-	 background: url(home-background.jpg) center center fixed;
     background-color: rgb(255, 248, 238);
+    background-image: url(home-background.jpg);
+    background-position: center;
+    background-attachment: fixed;
     background-size: cover;
     position: relative;
     min-height: 100vh;
 }
+
 
 div.container {
     position: relative;
